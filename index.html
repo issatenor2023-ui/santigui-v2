@@ -230,7 +230,7 @@ self.onmessage=async function(e){
 'use strict';
 var $=function(id){return document.getElementById(id);};
 var NAMES=['Personne','Vélo','Voiture','Moto','Avion','Bus','Train','Camion','Bateau','Feu tricolore','Borne d’incendie','Panneau stop','Parcmètre','Banc','Oiseau','Chat','Chien','Cheval','Mouton','Vache','Éléphant','Ours','Zèbre','Girafe','Sac à dos','Parapluie','Sac à main','Cravate','Valise','Frisbee','Skis','Snowboard','Ballon','Cerf-volant','Batte de baseball','Gant de baseball','Skateboard','Planche de surf','Raquette de tennis','Bouteille','Verre à vin','Tasse','Fourchette','Couteau','Cuillère','Bol','Banane','Pomme','Sandwich','Orange','Brocoli','Carotte','Hot-dog','Pizza','Beignet','Gâteau','Chaise','Canapé','Plante en pot','Lit','Table à manger','Toilettes','Télévision','Ordinateur portable','Souris','Télécommande','Clavier','Téléphone','Micro-ondes','Four','Grille-pain','Évier','Réfrigérateur','Livre','Horloge','Vase','Ciseaux','Ours en peluche','Sèche-cheveux','Brosse à dents'];
-var LIVE_SIZE=320, PHOTO_SIZE=640;
+var LIVE_SIZE=320, PHOTO_SIZE=320;
 var settings={conf:0.25,facing:'environment'};
 try{var st=JSON.parse(localStorage.getItem('santigui_v2_settings_v2')||'{}'); if(st&&typeof st==='object'){ if(typeof st.conf==='number') settings.conf=Math.max(0.15,Math.min(0.8,st.conf)); if(st.facing==='user'||st.facing==='environment') settings.facing=st.facing; }}catch(e){}
 function saveSettings(){try{localStorage.setItem('santigui_v2_settings_v2',JSON.stringify(settings));}catch(e){}}
